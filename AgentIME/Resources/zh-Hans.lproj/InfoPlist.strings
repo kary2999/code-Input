@@ -1,0 +1,5 @@
+/* 系统设置「简体中文」列表里显示的名称 */
+"CFBundleDisplayName" = "Code";
+"CFBundleName" = "Code";
+"com.agentime.inputmethod.Code" = "Code";
+"com.agentime.inputmethod.Code.Hans" = "Code";

@@ -1,0 +1,5 @@
+/* Display names for Code IME in System Settings */
+"CFBundleDisplayName" = "Code";
+"CFBundleName" = "Code";
+"com.agentime.inputmethod.Code" = "Code";
+"com.agentime.inputmethod.Code.Hans" = "Code";
